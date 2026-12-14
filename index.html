@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio of J Kishore NandaKumar — BCA Student and Aspiring Software Developer skilled in Java, SQL, HTML, and CSS." />
+  <title>J Kishore NandaKumar | BCA Student &amp; Aspiring Software Developer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Display), Inter (Body), JetBrains Mono (Code/Tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Subtle animated background canvas & ambient gradients -->
+  <div class="bg-ambient" aria-hidden="true">
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ===================== STICKY NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="J Kishore NandaKumar Home">
+        <span class="brand-badge">JKN</span>
+        <span class="brand-text">J Kishore NandaKumar</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-links">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== 1. HOME / HERO SECTION ===================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Entry-Level Software Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">J Kishore NandaKumar</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            BCA Student <span class="divider-pipe" aria-hidden="true">|</span> Aspiring Software Developer
+          </p>
+
+          <p class="hero-intro">
+            Passionate about software development, structured programming, and building
+            thoughtful technology solutions. Currently pursuing my Bachelor of Computer Applications
+            while sharpening my foundation in Java, SQL, and modern web technologies.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-chip">
+              <span class="chip-dot"></span>
+              <span>Java &amp; OOP</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="chip-dot"></span>
+              <span>SQL Databases</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="chip-dot"></span>
+              <span>HTML &amp; CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <div class="profile-ring">
+              <div class="profile-image-wrap">
+                <!-- Profile photo placed in assets/profile.jpg -->
+                <img src="assets/profile.jpg" alt="Portrait of J Kishore NandaKumar" class="profile-image"
+                  id="profile-image" />
+                <!-- Fallback placeholder shown only if profile image cannot be loaded -->
+                <div class="profile-fallback" id="profile-fallback" aria-hidden="true">
+                  <span>JKN</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-top">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>Software Dev Focus</span>
+            </div>
+
+            <div class="floating-badge floating-badge-bottom">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>BCA Undergraduate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ===================== 2. ABOUT ME SECTION ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Building a Strong Foundation in Software Engineering</h2>
+          <p class="section-subtitle">
+            Dedicated to writing clean code, solving practical problems, and continuously growing as a developer.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card reveal">
+            <div class="about-lead">
+              <p>
+                I am <strong>J Kishore NandaKumar</strong>, a Bachelor of Computer Applications (BCA) student at
+                <strong>Prince Shri Venkateshwara Arts and Science College</strong>. My academic journey is focused
+                on mastering core computer science concepts and translating them into clean, usable software.
+              </p>
+              <p>
+                I enjoy breaking down complex challenges through structured programming and logical problem-solving.
+                Whether writing object-oriented code in <strong>Java</strong>, designing structured queries in
+                <strong>SQL</strong>, or crafting responsive interfaces with <strong>HTML</strong> and
+                <strong>CSS</strong>,
+                I focus on clarity, maintainability, and continuous improvement.
+              </p>
+              <p>
+                Beyond coursework, I actively explore modern web development and AI-assisted tools—such as
+                conceptualizing <strong>Smart Study AI</strong>—to learn how technology can make everyday learning
+                more effective. I am eager to contribute to collaborative engineering teams through internships and
+                entry-level software development opportunities.
+              </p>
+            </div>
+          </article>
+
+          <div class="about-pillars">
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 16 4-4-4-4"></path>
+                  <path d="m6 8-4 4 4 4"></path>
+                  <path d="m14.5 4-5 16"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming &amp; Problem Solving</h3>
+                <p>Applying object-oriented design and logical thinking to write readable, reliable solutions.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M9 21V9"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Web Development</h3>
+                <p>Designing structured, responsive layouts with clean semantics, modern styling, and intuitive UX.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2v4"></path>
+                  <path d="m16.2 7.8 2.9-2.9"></path>
+                  <path d="M18 12h4"></path>
+                  <path d="m16.2 16.2 2.9 2.9"></path>
+                  <path d="M12 18v4"></path>
+                  <path d="m4.9 19.1 2.9-2.9"></path>
+                  <path d="M2 12h4"></path>
+                  <path d="m4.9 4.9 2.9 2.9"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Learning New Technologies</h3>
+                <p>Staying curious about emerging software workflows, database systems, and AI-enabled applications.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. EDUCATION SECTION ===================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-subtitle">
+            Formal computer applications training focused on software engineering fundamentals.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+
+            <article class="glass-card education-card">
+              <div class="education-top">
+                <div class="education-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </div>
+                <span class="education-badge">Undergraduate Degree</span>
+              </div>
+
+              <h3 class="education-degree">Bachelor of Computer Applications (BCA)</h3>
+              <p class="education-institution">Prince Shri Venkateshwara Arts and Science College</p>
+
+              <p class="education-desc">
+                Pursuing an undergraduate degree in Computer Applications with a strong focus on software
+                development, relational database management, and modern web application design.
+              </p>
+
+              <div class="education-focus">
+                <span class="focus-label">Core Focus Areas:</span>
+                <div class="tag-list">
+                  <span class="tag">Object-Oriented Programming</span>
+                  <span class="tag">Database Management (SQL)</span>
+                  <span class="tag">Web Technologies</span>
+                  <span class="tag">Software Development Fundamentals</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. SKILLS SECTION ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Skills</span>
+          <h2 class="section-title">Core Technologies &amp; Foundations</h2>
+          <p class="section-subtitle">
+            Technologies I work with to build structured logic, manage data, and craft responsive web interfaces.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: Java -->
+          <article class="glass-card skill-card reveal" data-skill="java">
+            <div class="skill-header">
+              <div class="skill-icon skill-icon-java" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                  <line x1="6" x2="6" y1="2" y2="4"></line>
+                  <line x1="10" x2="10" y1="2" y2="4"></line>
+                  <line x1="14" x2="14" y1="2" y2="4"></line>
+                </svg>
+              </div>
+              <span class="skill-category">Programming</span>
+            </div>
+
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">
+              Object-oriented programming principles, classes and objects, control flow, and structured problem solving.
+            </p>
+
+            <div class="skill-meter">
+              <div class="skill-meter-meta">
+                <span>Core &amp; OOP Foundation</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Java proficiency">
+                <div class="progress-fill" data-width="80%"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Skill 2: SQL -->
+          <article class="glass-card skill-card reveal" data-skill="sql">
+            <div class="skill-header">
+              <div class="skill-icon skill-icon-sql" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </div>
+              <span class="skill-category">Database</span>
+            </div>
+
+            <h3 class="skill-name">SQL</h3>
+            <p class="skill-desc">
+              Relational database design, structured queries, filtering, joins, aggregations, and data management.
+            </p>
+
+            <div class="skill-meter">
+              <div class="skill-meter-meta">
+                <span>Queries &amp; Relational Data</span>
+                <span class="skill-percent">78%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"
+                aria-label="SQL proficiency">
+                <div class="progress-fill" data-width="78%"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Skill 3: HTML -->
+          <article class="glass-card skill-card reveal" data-skill="html">
+            <div class="skill-header">
+              <div class="skill-icon skill-icon-html" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="skill-category">Frontend Markup</span>
+            </div>
+
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc">
+              Clean semantic markup, accessible document structure, interactive forms, and SEO-friendly page hierarchy.
+            </p>
+
+            <div class="skill-meter">
+              <div class="skill-meter-meta">
+                <span>Semantic Structure</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"
+                aria-label="HTML proficiency">
+                <div class="progress-fill" data-width="88%"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Skill 4: CSS -->
+          <article class="glass-card skill-card reveal" data-skill="css">
+            <div class="skill-header">
+              <div class="skill-icon skill-icon-css" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <span class="skill-category">Styling &amp; Layout</span>
+            </div>
+
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-desc">
+              Responsive layouts using Flexbox and Grid, modern typography, smooth transitions, and dark-theme UI
+              styling.
+            </p>
+
+            <div class="skill-meter">
+              <div class="skill-meter-meta">
+                <span>Responsive Design &amp; UI</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"
+                aria-label="CSS proficiency">
+                <div class="progress-fill" data-width="85%"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. PROJECTS SECTION ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Applying software development concepts to solve real-world student learning challenges.
+          </p>
+        </div>
+
+        <article class="glass-card project-showcase reveal">
+          <div class="project-info">
+            <div class="project-badges">
+              <span class="project-featured-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+                Featured Project
+              </span>
+              <span class="project-type-badge">Web Application</span>
+            </div>
+
+            <h3 class="project-title">Smart Study AI</h3>
+
+            <p class="project-description">
+              An intelligent web application that converts students' uploaded study notes into a personalized
+              learning assistant.
+            </p>
+
+            <div class="project-features-wrap">
+              <h4 class="features-heading">Key Capabilities</h4>
+              <ul class="project-features">
+                <li>
+                  <span class="feature-check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </span>
+                  <span>Summarizes uploaded study notes into concise, structured revision points.</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </span>
+                  <span>Answers questions directly based on uploaded study materials.</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </span>
+                  <span>Automatically generates practice quizzes for self-assessment.</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </span>
+                  <span>Creates interactive flashcards for active recall and effective learning.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-tags" aria-label="Project Technologies">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">AI Study Assistant</span>
+              <span class="tech-tag">Interactive Learning</span>
+            </div>
+          </div>
+
+          <!-- Interactive Feature Preview Widget for Smart Study AI -->
+          <div class="project-preview" aria-label="Interactive Smart Study AI Feature Preview">
+            <div class="preview-window">
+              <div class="preview-topbar">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="preview-label">Smart Study AI — Workflow Preview</span>
+              </div>
+
+              <div class="preview-tabs" role="tablist" aria-label="Smart Study AI Features">
+                <button type="button" class="preview-tab active" role="tab" aria-selected="true"
+                  data-tab="summary">Summary</button>
+                <button type="button" class="preview-tab" role="tab" aria-selected="false"
+                  data-tab="qa">Q&amp;A</button>
+                <button type="button" class="preview-tab" role="tab" aria-selected="false" data-tab="quiz">Quiz</button>
+                <button type="button" class="preview-tab" role="tab" aria-selected="false"
+                  data-tab="flashcard">Flashcards</button>
+              </div>
+
+              <div class="preview-body">
+                <!-- Tab 1: Summary -->
+                <div class="preview-panel active" id="tab-summary" role="tabpanel">
+                  <div class="mock-file-chip">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    <span>DBMS_Normalization_Notes.pdf</span>
+                  </div>
+                  <div class="mock-summary-box">
+                    <h5>Generated Key Takeaways</h5>
+                    <ul>
+                      <li><strong>1NF:</strong> Ensures atomic values in every table column with no repeating groups.
+                      </li>
+                      <li><strong>2NF:</strong> Removes partial dependencies on composite primary keys.</li>
+                      <li><strong>3NF:</strong> Eliminates transitive dependencies between non-key attributes.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Tab 2: Q&A -->
+                <div class="preview-panel" id="tab-qa" role="tabpanel" hidden>
+                  <div class="mock-chat">
+                    <div class="chat-bubble chat-user">
+                      <span class="chat-role">Student</span>
+                      <p>What problem does 3NF solve in relational databases?</p>
+                    </div>
+                    <div class="chat-bubble chat-ai">
+                      <span class="chat-role">Smart Study AI</span>
+                      <p>Based on your uploaded notes, Third Normal Form (3NF) removes transitive dependencies so
+                        non-key attributes depend strictly on the primary key, reducing redundancy and update anomalies.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tab 3: Interactive Quiz -->
+                <div class="preview-panel" id="tab-quiz" role="tabpanel" hidden>
+                  <div class="mock-quiz">
+                    <p class="quiz-question">Q1. Which normal form eliminates partial dependencies on a composite key?
+                    </p>
+                    <div class="quiz-options">
+                      <button type="button" class="quiz-option" data-correct="false">First Normal Form (1NF)</button>
+                      <button type="button" class="quiz-option" data-correct="true">Second Normal Form (2NF)</button>
+                      <button type="button" class="quiz-option" data-correct="false">Unnormalized Form (UNF)</button>
+                    </div>
+                    <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+                  </div>
+                </div>
+
+                <!-- Tab 4: Interactive Flashcard -->
+                <div class="preview-panel" id="tab-flashcard" role="tabpanel" hidden>
+                  <div class="flashcard-stage">
+                    <button type="button" class="flashcard" id="demo-flashcard" aria-label="Click to flip flashcard">
+                      <div class="flashcard-inner">
+                        <div class="flashcard-face flashcard-front">
+                          <span class="fc-label">Term — Click to Flip</span>
+                          <p>Primary Key (SQL)</p>
+                        </div>
+                        <div class="flashcard-face flashcard-back">
+                          <span class="fc-label">Definition — Click to Flip</span>
+                          <p>A unique identifier for each record in a relational table that cannot contain NULL values.
+                          </p>
+                        </div>
+                      </div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== 6. CONTACT SECTION ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Interested in discussing internships, entry-level software developer roles, or collaboration? Feel free to
+            reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Information & Profile Placeholders -->
+          <div class="contact-info reveal">
+            <div class="glass-card contact-card">
+              <h3>Connect With Me</h3>
+              <p class="contact-card-lead">
+                I am open to campus placement opportunities, internships, and technical discussions.
+                Feel free to connect via LinkedIn, GitHub, or send a message using the form.
+              </p>
+
+              <div class="contact-links">
+                <!-- PLACEHOLDER: Replace with your actual email address -->
+                <div class="contact-link-item">
+                  <div class="contact-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-link-body">
+                    <span class="contact-link-label">Email <span class="placeholder-pill">Placeholder</span></span>
+                    <a href="mailto:kishorenandakumarj@gmail.com" class="contact-link-value" id="placeholder-email">
+                      kishorenandakumarj@gmail.com
+                    </a>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy="your.email@example.com"
+                    aria-label="Copy email placeholder">
+                    Copy
+                  </button>
+                </div>
+
+                <!-- LinkedIn Profile -->
+                <div class="contact-link-item">
+                  <div class="contact-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect width="4" height="12" x="2" y="9"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </div>
+                  <div class="contact-link-body">
+                    <span class="contact-link-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/kishore-nandakumar-j-4776a3429?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+                      target="_blank" rel="noopener noreferrer" class="contact-link-value">
+                      linkedin.com/in/kishore-nandakumar-j-4776a3429
+                    </a>
+                  </div>
+                </div>
+
+                <!-- GitHub Profile -->
+                <div class="contact-link-item">
+                  <div class="contact-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                      </path>
+                      <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-link-body">
+                    <span class="contact-link-label">GitHub</span>
+                    <a href="https://github.com/kishorenandakumarj-blip/portfolio" target="_blank"
+                      rel="noopener noreferrer" class="contact-link-value">
+                      github.com/kishorenandakumarj-blip
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap reveal">
+            <!--
+              BACKEND INTEGRATION NOTE:
+              This form validates inputs on the client side and displays confirmation feedback.
+              To deliver emails directly without a server, connect this form's submit handler in
+              script.js (or set the form's action attribute) to a service like Formspree, Web3Forms,
+              EmailJS, or your own backend REST endpoint.
+            -->
+            <form class="glass-card contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" placeholder="Enter your full name" required
+                    autocomplete="name" />
+                  <span class="field-error" id="error-name"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="name@company.com" required
+                    autocomplete="email" />
+                  <span class="field-error" id="error-email"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Internship / Software Developer Opportunity"
+                  required />
+                <span class="field-error" id="error-subject"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                  required></textarea>
+                <span class="field-error" id="error-message"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                  <span>Send Message</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                    <path d="M22 2 11 13"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <p class="form-backend-note">
+                Frontend validation active. Connect a backend endpoint (e.g., Formspree, EmailJS, or REST API) in
+                <code>script.js</code> for live email delivery.
+              </p>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-badge">JKN</span>
+        <div>
+          <p class="footer-name">J Kishore NandaKumar</p>
+          <p class="footer-role">BCA Student | Aspiring Software Developer</p>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/kishorenandakumarj-blip" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kishore-nandakumar-j-4776a3429?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+          target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> J Kishore NandaKumar. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
